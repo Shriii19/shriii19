@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="200" viewBox="0 0 920 200" role="img" aria-labelledby="title desc">
-<title id="title">Open-source achievements, 2026 and 2025</title>
-<desc id="desc">2026: selected for project administration at Elite Coders Winter of Code, selected as a contributor at Open Source Connect Global and attended the AI-Driven Systems for Open Source Collaboration and Development workshop, and participated in Nexus Spring of Code. 2025: selected as a contributor for Elite Coders Winter of Code and GirlScript Summer of Code.</desc>
+<title id="title">Open-source achievements, 2025 to 2026</title>
+<desc id="desc">2025: selected as a contributor for Elite Coders Winter of Code and GirlScript Summer of Code. 2026: selected for project administration at Elite Coders Winter of Code, selected as a contributor at Open Source Connect Global and attended the AI-Driven Systems for Open Source Collaboration and Development workshop, and participated in Nexus Spring of Code.</desc>
 <defs><linearGradient id="all" gradientUnits="userSpaceOnUse" x1="92" x2="828" y1="0" y2="0"><stop stop-color="#0eaaad"/><stop offset=".5" stop-color="#308bdb"/><stop offset="1" stop-color="#8268ec"/></linearGradient>
-<linearGradient id="recent" gradientUnits="userSpaceOnUse" x1="60" x2="300" y1="0" y2="0"><stop stop-color="#0eaaad"/><stop offset="1" stop-color="#308bdb"/></linearGradient>
-<linearGradient id="early" gradientUnits="userSpaceOnUse" x1="90" x2="270" y1="0" y2="0"><stop stop-color="#5c78e6"/><stop offset="1" stop-color="#8268ec"/></linearGradient>
+<linearGradient id="early" gradientUnits="userSpaceOnUse" x1="90" x2="270" y1="0" y2="0"><stop stop-color="#0eaaad"/><stop offset="1" stop-color="#199cbf"/></linearGradient>
+<linearGradient id="recent" gradientUnits="userSpaceOnUse" x1="60" x2="300" y1="0" y2="0"><stop stop-color="#308bdb"/><stop offset="1" stop-color="#8268ec"/></linearGradient>
 <style>
       text { text-anchor: middle; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
       .name { fill:#182738; font-size:22px; font-weight:700; }
@@ -16,8 +16,8 @@
         .name { fill:#eff5fc; } .year,.note { fill:#a7b9cb; } .guide { stroke:#344353; }
       }
     </style></defs>
-<g class="year-group"><path class="guide" d="M8 17 H234.0 M318.0 17 H544"/><text class="year" x="276.0" y="22">2026</text></g>
-<g class="year-group"><path class="guide" d="M560 17 H694.0 M778.0 17 H912"/><text class="year" x="736.0" y="22">2025</text></g>
+<g class="year-group"><path class="guide" d="M8 17 H142.0 M226.0 17 H360"/><text class="year" x="184.0" y="22">2025</text></g>
+<g class="year-group"><path class="guide" d="M376 17 H602.0 M686.0 17 H912"/><text class="year" x="644.0" y="22">2026</text></g>
 <path class="rail" d="M102 53 H266 M286 53 H450 M470 53 H634 M654 53 H818" fill="none" stroke="url(#all)" stroke-width="4"/>
 <g class="event" transform="translate(92 53)">
 <circle r="9" fill="none" stroke="#0eaaad" stroke-width="2.7"/>
@@ -25,13 +25,33 @@
 <text class="name" y="43">Elite Coders</text>
 <text class="name" y="69">Winter of Code</text>
 <g class="badge" transform="translate(0 81)">
-<rect x="-87.0" width="174" height="28" rx="14.0" fill="#7045ad"/>
-<text class="role" y="19">Selected · Project admin</text>
+<rect x="-81.5" width="163" height="28" rx="14.0" fill="#195fa3"/>
+<text class="role" y="19">Selected · Contributor</text>
 </g>
 </g>
 <g class="event" transform="translate(276 53)">
 <circle r="9" fill="none" stroke="#199cbf" stroke-width="2.7"/>
 <circle r="5.3" fill="#199cbf"/>
+<text class="name" y="43">GirlScript</text>
+<text class="name" y="69">Summer of Code</text>
+<g class="badge" transform="translate(0 81)">
+<rect x="-81.5" width="163" height="28" rx="14.0" fill="#195fa3"/>
+<text class="role" y="19">Selected · Contributor</text>
+</g>
+</g>
+<g class="event" transform="translate(460 53)">
+<circle r="9" fill="none" stroke="#308bdb" stroke-width="2.7"/>
+<circle r="5.3" fill="#308bdb"/>
+<text class="name" y="43">Elite Coders</text>
+<text class="name" y="69">Winter of Code</text>
+<g class="badge" transform="translate(0 81)">
+<rect x="-87.0" width="174" height="28" rx="14.0" fill="#7045ad"/>
+<text class="role" y="19">Selected · Project admin</text>
+</g>
+</g>
+<g class="event" transform="translate(644 53)">
+<circle r="9" fill="none" stroke="#5c78e6" stroke-width="2.7"/>
+<circle r="5.3" fill="#5c78e6"/>
 <text class="name" y="43">Open Source</text>
 <text class="name" y="69">Connect Global</text>
 <g class="badge" transform="translate(0 81)">
@@ -40,34 +60,14 @@
 </g>
 <text class="note" y="131">AI-driven open-source workshop</text>
 </g>
-<g class="event" transform="translate(460 53)">
-<circle r="9" fill="none" stroke="#308bdb" stroke-width="2.7"/>
-<circle r="5.3" fill="#308bdb"/>
+<g class="event" transform="translate(828 53)">
+<circle r="9" fill="none" stroke="#8268ec" stroke-width="2.7"/>
+<circle r="5.3" fill="#8268ec"/>
 <text class="name" y="43">Nexus Spring</text>
 <text class="name" y="69">of Code</text>
 <g class="badge" transform="translate(0 81)">
 <rect x="-50.0" width="100" height="28" rx="14.0" fill="#146d58"/>
 <text class="role" y="19">Participant</text>
-</g>
-</g>
-<g class="event" transform="translate(644 53)">
-<circle r="9" fill="none" stroke="#5c78e6" stroke-width="2.7"/>
-<circle r="5.3" fill="#5c78e6"/>
-<text class="name" y="43">Elite Coders</text>
-<text class="name" y="69">Winter of Code</text>
-<g class="badge" transform="translate(0 81)">
-<rect x="-81.5" width="163" height="28" rx="14.0" fill="#195fa3"/>
-<text class="role" y="19">Selected · Contributor</text>
-</g>
-</g>
-<g class="event" transform="translate(828 53)">
-<circle r="9" fill="none" stroke="#8268ec" stroke-width="2.7"/>
-<circle r="5.3" fill="#8268ec"/>
-<text class="name" y="43">GirlScript</text>
-<text class="name" y="69">Summer of Code</text>
-<g class="badge" transform="translate(0 81)">
-<rect x="-81.5" width="163" height="28" rx="14.0" fill="#195fa3"/>
-<text class="role" y="19">Selected · Contributor</text>
 </g>
 </g>
 </svg>

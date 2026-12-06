@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="326" viewBox="0 0 360 326" role="img" aria-labelledby="title desc">
+<title id="title">Open-source achievements, 2026 and 2025</title>
+<desc id="desc">2026: selected for project administration at Elite Coders Winter of Code, selected as a contributor at Open Source Connect Global and attended the AI-Driven Systems for Open Source Collaboration and Development workshop, and participated in Nexus Spring of Code. 2025: selected as a contributor for Elite Coders Winter of Code and GirlScript Summer of Code.</desc>
+<defs><linearGradient id="all" gradientUnits="userSpaceOnUse" x1="92" x2="828" y1="0" y2="0"><stop stop-color="#0eaaad"/><stop offset=".5" stop-color="#308bdb"/><stop offset="1" stop-color="#8268ec"/></linearGradient>
+<linearGradient id="recent" gradientUnits="userSpaceOnUse" x1="60" x2="300" y1="0" y2="0"><stop stop-color="#0eaaad"/><stop offset="1" stop-color="#308bdb"/></linearGradient>
+<linearGradient id="early" gradientUnits="userSpaceOnUse" x1="90" x2="270" y1="0" y2="0"><stop stop-color="#5c78e6"/><stop offset="1" stop-color="#8268ec"/></linearGradient>
+<style>
+      text { text-anchor: middle; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+      .name { fill:#182738; font-size:14.5px; font-weight:700; }
+      .year { fill:#526477; font:700 15px ui-monospace,Consolas,monospace; letter-spacing:1px; }
+      .note { fill:#526477; font-size:12px; }
+      .guide { fill:none; stroke:#b3c1cf; stroke-width:1; }
+      .role { fill:#fff; font-size:13px; font-weight:650; }
+      .selected { fill:#fff; font-size:11px; font-weight:500; }
+      @media (prefers-color-scheme:dark) {
+        .name { fill:#eff5fc; } .year,.note { fill:#a7b9cb; } .guide { stroke:#344353; }
+      }
+    </style></defs>
+<g class="year-group"><path class="guide" d="M8 12 H147.0 M213.0 12 H352"/><text class="year" x="180.0" y="17">2026</text></g>
+<path class="rail" d="M68 40 H172 M188 40 H292" fill="none" stroke="url(#recent)" stroke-width="4"/>
+<g class="year-group"><path class="guide" d="M8 196 H147.0 M213.0 196 H352"/><text class="year" x="180.0" y="201">2025</text></g>
+<path class="rail" d="M98 223 H262" fill="none" stroke="url(#early)" stroke-width="4"/>
+<g class="event" transform="translate(60 40)">
+<circle r="7.5" fill="none" stroke="#0eaaad" stroke-width="2.7"/>
+<circle r="3.8" fill="#0eaaad"/>
+<text class="name" y="30">Elite Coders</text>
+<text class="name" y="49">Winter of Code</text>
+<g class="badge" transform="translate(0 59)">
+<rect x="-52.0" width="104" height="35" rx="12" fill="#7045ad"/>
+<text class="selected" y="12">Selected</text>
+<text class="role" y="28">Project admin</text>
+</g>
+</g>
+<g class="event" transform="translate(180 40)">
+<circle r="7.5" fill="none" stroke="#199cbf" stroke-width="2.7"/>
+<circle r="3.8" fill="#199cbf"/>
+<text class="name" y="30">Open Source</text>
+<text class="name" y="49">Connect Global</text>
+<g class="badge" transform="translate(0 59)">
+<rect x="-49.0" width="98" height="35" rx="12" fill="#195fa3"/>
+<text class="selected" y="12">Selected</text>
+<text class="role" y="28">Contributor</text>
+</g>
+<text class="note" y="110">AI-driven open-source</text>
+<text class="note" y="125">workshop</text>
+</g>
+<g class="event" transform="translate(300 40)">
+<circle r="7.5" fill="none" stroke="#308bdb" stroke-width="2.7"/>
+<circle r="3.8" fill="#308bdb"/>
+<text class="name" y="30">Nexus Spring</text>
+<text class="name" y="49">of Code</text>
+<g class="badge" transform="translate(0 64)">
+<rect x="-44.0" width="88" height="25" rx="12.5" fill="#146d58"/>
+<text class="role" y="17">Participant</text>
+</g>
+</g>
+<g class="event" transform="translate(90 223)">
+<circle r="7.5" fill="none" stroke="#5c78e6" stroke-width="2.7"/>
+<circle r="3.8" fill="#5c78e6"/>
+<text class="name" y="30">Elite Coders</text>
+<text class="name" y="49">Winter of Code</text>
+<g class="badge" transform="translate(0 59)">
+<rect x="-49.0" width="98" height="35" rx="12" fill="#195fa3"/>
+<text class="selected" y="12">Selected</text>
+<text class="role" y="28">Contributor</text>
+</g>
+</g>
+<g class="event" transform="translate(270 223)">
+<circle r="7.5" fill="none" stroke="#8268ec" stroke-width="2.7"/>
+<circle r="3.8" fill="#8268ec"/>
+<text class="name" y="30">GirlScript</text>
+<text class="name" y="49">Summer of Code</text>
+<g class="badge" transform="translate(0 59)">
+<rect x="-49.0" width="98" height="35" rx="12" fill="#195fa3"/>
+<text class="selected" y="12">Selected</text>
+<text class="role" y="28">Contributor</text>
+</g>
+</g>
+</svg>
